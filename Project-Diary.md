@@ -6,7 +6,7 @@ Welcome to the agile-fire-monkeys wiki!
 På fredagen när vi fick vår uppgift så var vi 3 på plats och 2 online. 
 Vi satte oss ner och pratade om hur vi skulle lägga upp arbetet, frågade Maja om hur vi skulle tänka. 
 
-Vi började med att diskutera hur vi tänkte och vart vi skulle lägga upp vårt Projekt. Vi valde att använda oss Github Projects.
+Vi började med att diskutera hur vi tänkte och vart vi skulle lägga upp vårt Projekt. Vi valde att använda oss Github Projects. Vi började även diskutera potentiella user-stories. Sen delade vi upp arbetet genom att be alla i gruppen skriva user-stories för två requirements för uppgiften var tills måndagen. 
 
 
 
