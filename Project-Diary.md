@@ -12,5 +12,5 @@ Vi började med att diskutera hur vi tänkte och vart vi skulle lägga upp vårt
 
 
 - Måndag 25/4
-På måndagen satt vi på Discord och hade våran daily Scrum för att diskutera snabbt våra User-stories. Vi planerade lite hur vår vecka ska se ut & vad vi hade gjort för user-stories
+På måndagen satt vi på Discord och hade våran daily Scrum för att diskutera snabbt våra User-stories. Vi planerade lite hur vår vecka ska se ut & vad vi hade gjort för user-stories. Vi pratade om vad hade för mål till våran första sprint.
 
