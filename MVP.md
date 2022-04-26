@@ -1,1 +1,5 @@
-MVP
+Minimal viable product.
+
+-
+-
+-
