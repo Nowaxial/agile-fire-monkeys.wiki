@@ -17,5 +17,5 @@ På måndagen satt vi på Discord och hade våran daily Scrum för att diskutera
 
 ## **- Tisdag 26/4**
 
-På tisdagen så hade vi en daily Scrum där vi satt & diskuterade uppgiften & våra user-stories mer djupgående. Vi pratade om hur det kan se ut designmässigt och vad vi förväntar oss 
+På tisdagen så hade vi en daily Scrum där vi satt & diskuterade uppgiften & våra user-stories mer djupgående. Vi pratade om hur det kan se ut designmässigt och vad vi förväntar oss. Vi har även försökta gradera user storys utifrån prioritet samt estimera poäng/tid per userstory. 
 
