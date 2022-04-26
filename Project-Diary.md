@@ -12,5 +12,10 @@ Vi började med att diskutera hur vi tänkte och vart vi skulle lägga upp vårt
 
 
 ## **- Måndag 25/4**
+
 På måndagen satt vi på Discord och hade våran daily Scrum för att diskutera snabbt våra User-stories. Vi planerade lite hur vår vecka ska se ut & vad vi hade gjort för user-stories. Vi pratade om estimatet time och bestämde oss för prata om detta på tisdagen.
+
+## **- Tisdag 26/4**
+
+På tisdagen så hade vi en daily Scrum där vi satt & diskuterade uppgiften & våra user-stories mer djupgående. Vi pratade om hur det kan se ut designmässigt och vad vi förväntar oss 
 
