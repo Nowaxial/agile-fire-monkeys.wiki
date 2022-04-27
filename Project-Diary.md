@@ -21,3 +21,6 @@ På tisdagen så hade vi en daily Scrum där vi satt & diskuterade uppgiften & v
 Vi hade lite diskussioner angående våra user-stories; då de ligger i ett eget cart under vårat projekt, är de dessa som sedan sedan blir vår sprintbacklog? Ska våra user-stories delas in i tasks? Hur tydliga ska vara user-stories vara? Hur djupt ska man gå i varje user-storie?
 Då vi idag känner att vi alla nog är förvirrade om hur vi ska göra så kommer vi under morgondagen diskutera detta med Christoffer så vi får en mer klarbild. För just nu tror jag att det känns lite oklart om hur vi ska gå vidare
 
+## **- Onsdag 27/4**
+
+## **- Torsdag 27/4**
