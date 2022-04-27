@@ -31,3 +31,4 @@ Vi gjorde sprintplaneringsmötet och bestämde vilka userstories som går för s
 
 
 ## **- Torsdag 27/4**
+Under dagen reflekterar vi och skriver ner hur anser att det har gått under projektet gång.
