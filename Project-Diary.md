@@ -22,6 +22,9 @@ Vi hade lite diskussioner angående våra user-stories; då de ligger i ett eget
 Då vi idag känner att vi alla nog är förvirrade om hur vi ska göra så kommer vi under morgondagen diskutera detta med Christoffer så vi får en mer klarbild. För just nu tror jag att det känns lite oklart om hur vi ska gå vidare
 
 ## **- Onsdag 27/4**
+På morgonen hade vi daily scrum där vi diskuterade gårdagens agenda & även fick även lite feedback av Christoffer om våra user-stories. Att vi tänkt på rätt sätt och även gått igenom stories som vi inte hade poängsatt och även poängsätte nya som vi la till.
+Efter vårat samtal med Christoffer & våra diskussioner så känns det som om vi har mer kött på benen än vad vi hade under gårdagen.
 Har idag fortsatt estimera poäng på userstorys, lagt till samt tagit bort och redigerat userstorys, gjort en figma sketchup på en hemsida. 
+Vi har även ritat upp våran figma-skiss på white-board så vi får en mer övergripande syn hur & vart våra user-stories hör hemma.
 
 ## **- Torsdag 27/4**
