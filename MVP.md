@@ -1,5 +1,0 @@
-Minimal viable product.
-
-- 
--
--
