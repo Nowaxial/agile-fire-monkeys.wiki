@@ -26,5 +26,8 @@ På morgonen hade vi daily scrum där vi diskuterade gårdagens agenda & även f
 Efter vårat samtal med Christoffer & våra diskussioner så känns det som om vi har mer kött på benen än vad vi hade under gårdagen.
 Har idag fortsatt estimera poäng på userstorys, lagt till samt tagit bort och redigerat userstorys, gjort en figma sketchup på en hemsida. 
 Vi har även ritat upp våran figma-skiss på white-board så vi får en mer övergripande syn hur & vart våra user-stories hör hemma.
+Vi bestämde oss för att prioritera våra user stories och lägga till dem i backlogprodukten.
+Vi gjorde sprintplaneringsmötet och bestämde vilka userstories som går för sprintbacklog, vi också diskuterade och skrev vårt sprintmål.
+
 
 ## **- Torsdag 27/4**
