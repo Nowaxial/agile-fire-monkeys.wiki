@@ -22,5 +22,6 @@ Vi hade lite diskussioner angående våra user-stories; då de ligger i ett eget
 Då vi idag känner att vi alla nog är förvirrade om hur vi ska göra så kommer vi under morgondagen diskutera detta med Christoffer så vi får en mer klarbild. För just nu tror jag att det känns lite oklart om hur vi ska gå vidare
 
 ## **- Onsdag 27/4**
+Har idag fortsatt estimera poäng på userstorys, lagt till samt tagit bort och redigerat userstorys, gjort en figma sketchup på en hemsida. 
 
 ## **- Torsdag 27/4**
